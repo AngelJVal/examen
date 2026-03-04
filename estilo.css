@@ -1,0 +1,124 @@
+/* RESET */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(to right, #141e30, #243b55);
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* HEADER */
+.inicio{
+    text-align: center;
+    padding: 25px;
+    background-color: #000;
+    letter-spacing: 2px;
+    font-size: 1.2rem;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+/* CONTENEDOR PRINCIPAL */
+.Contenedor{
+    flex: 1;
+    padding: 40px;
+}
+
+/* NAVBAR */
+nav{
+    background-color: #111;
+    border-radius: 10px;
+    margin-bottom: 40px;
+}
+
+.menu{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+.menu li{
+    position: relative;
+}
+
+.menu a{
+    display: block;
+    padding: 15px 25px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.menu a:hover{
+    background-color: crimson;
+    border-radius: 5px;
+}
+
+/* SUBMENÚ */
+.submenu{
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #222;
+    list-style: none;
+    min-width: 150px;
+    border-radius: 5px;
+}
+
+.submenu li a{
+    padding: 10px;
+}
+
+.dropdown:hover .submenu{
+    display: block;
+}
+
+/* TABLA */
+.tabla{
+    margin: 0 auto;
+    border-spacing: 40px;
+}
+
+/* IMÁGENES */
+.foto{
+    width: 200px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.foto:hover{
+    transform: scale(1.08);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.8);
+}
+
+/* BOTÓN CREADORES */
+.creadores{
+    display: block;
+    width: 150px;
+    margin: 40px auto 0;
+    text-align: center;
+    padding: 12px;
+    background-color: crimson;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.creadores:hover{
+    background-color: darkred;
+    transform: scale(1.05);
+}
